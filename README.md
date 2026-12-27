@@ -36,3 +36,8 @@ python -m unittest discover -s scripts -v
 ## 说明
 
 本仓库仅用于个人版本备份与校验工具存放，启动器本体版权归原项目作者所有。
+
+## Verification Workflow
+
+![Verification Workflow](docs/workflow.png)
+
