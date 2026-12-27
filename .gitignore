@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.7z
+*.exe
+.DS_Store
+Thumbs.db
